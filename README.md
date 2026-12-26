@@ -7,11 +7,11 @@
 
 - 🌱 I’m currently learning **Bazel, GTest**
 
-- 📝 I regularly write articles on [praneethsarode.tech](praneethsarode.tech)
+- 📝 I regularly write articles on [psarode.com](psarode.com)
 
-- 📫 How to reach me **praneethsarode@gmail.com**
+- 📫 How to reach me **me@psarode.com**
 
-- 📄 Know about my experiences [praneethsarode.tech/resume](praneethsarode.tech/resume)
+- 📄 Know about my experiences [psarode.com/resume](psarode.com/resume)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
